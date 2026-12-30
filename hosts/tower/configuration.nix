@@ -7,6 +7,7 @@
 {
   imports = [
     ./hardware-configuration.nix
+    ./swap.nix
     ../../modules/nixos
     ../../modules/users/gideon.nix
   ];
